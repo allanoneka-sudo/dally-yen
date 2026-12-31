@@ -16,13 +16,13 @@ padding:100px}
 <title>contact</title>
 
 </head>
-<form>
+<form action="https://formsubmit.co/allanoneka@gmail.com" method="POST">
 <div id="header">
 <section id="contact form">
   <div class="container">
   <h1 class="1-heading">Contact Us</h1>
   <p1>Please fill in the form below to contact us</p1>
-  <form section="process-php">
+  
 <BR>
 <nav align="left">
   
@@ -46,23 +46,23 @@ padding:100px}
 
   <div class="form-list">
   <label for="e-mail">E-mail</label>
-  <input type="text" name="e-mail" id="e-mail">
+  <input type="email" name="e-mail" id="e-mail">
 </div>
 <br>
   <div class="form-list">
   <label for="message">Message</label>
-  <input type="text" name"message" id="message"></text area>
+  <textarea name="message" id="message" required></textarea>
 <br>
 <B> Your Remarks: </B>
-<INPUT TYPE="radio" NAME="Size" 
-VALUE="Large">Interested
-<INPUT TYPE="radio" NAME="Size" 
-VALUE="Medium">Still not sure
-<INPUT TYPE="radio" NAME="Size" 
-VALUE="Small">Later
+<INPUT TYPE="radio" NAME="remarks" 
+VALUE="interested">Interested
+<INPUT TYPE="radio" NAME="remarks" 
+VALUE="still not sure">Still not sure
+<INPUT TYPE="radio" NAME="remarks" 
+VALUE="later">Later
 <br>
 <B>WHICH IS YOUR FAVOURITE COLOR DESIGN:</B>
-<SELECT>
+<SELECT name="color-design">
 <OPTION VALUE="orange">ORANGE 
 <OPTION VALUE="yellow">YELLOW
 <OPTION VALUE="red">RED
@@ -74,9 +74,9 @@ VALUE="Small">Later
 <br>
 <div>
  
-<P>We are so delighted to have you contact us, lets see what you get best from us, at your service.</p>
+<P>We are so delighted to have you contact us, let's see what you get best from us, at your service.</p>
 
-<a href="mailto:your-allanoneka@gmail.com"><button>SUBMIT</button></a>
+<button type="submit">SUBMIT</button>
 </div>
 </form>
 </html>
